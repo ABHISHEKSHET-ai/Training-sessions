@@ -1,0 +1,67 @@
+/*body{
+    /*background: linear-gradient(to left , rgb(107, 95, 233),rgb(183, 233, 76));
+    background-repeat: no-repeat; */
+    /* background-image: url(https://t3.ftcdn.net/jpg/07/91/42/62/360_F_791426248_vtulhHo6DfZxGFYvdm5pocx4YCOLgO7z.jpg);
+    background-repeat: no-repeat; */
+    /* bckgrd img covers the whole display */
+    /* background-attachment: fixed; */
+    /* it take all size of background */
+    /* background-size: cover; */
+
+    
+
+/* #p1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(198, 70, 41);
+
+}
+
+#p2 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: green;
+}
+
+#p3 {
+    font-family: 'Courier New', Courier, monospace;
+    color: blueviolet;
+} 
+
+#p4 {
+    font-family: sans-serif;
+    font-weight:200;
+    font-style:italic;
+    border-style: solid;
+    border-width: 2px;
+    border-color: rgb(197, 20, 220);
+    text-align:center;
+    text-decoration:2px rgb(73, 148, 217) dashed underline;
+    border-width:3px;
+    border-radius:20px;
+    background: linear-gradient(to right ,rgb(103, 103, 214),pink);
+}
+
+
+#p5 {
+    font-family: 'Lucida Console', Monaco, monospace;
+    color: rgb(34, 0, 255);
+    text-decoration:dashed underline;
+    text-decoration-color: rgb(255, 1, 221);
+}
+
+.roboto-condensed-abhi {
+    font-family: "Roboto Condensed", sans-serif;
+    font-optical-sizing:auto;
+    font-weight:150;
+    font-style:normal;
+}
+h1 {
+    text-align:center;
+    text-decoration: 3px dotted underline blue;
+    background-color: rgb(224, 137, 151);
+} */
+
+#div {
+    margin: 3px;
+    padding: 30px;
+    border: 7px solid black;
+}

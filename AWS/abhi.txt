@@ -1,0 +1,73 @@
+# Professional & Technical Profile
+
+## Education
+- Currently pursuing the third year of an Information Technology degree.
+- Interested in software development, programming, and emerging technologies.
+- Academic knowledge of Web Technologies, Database Management Systems (DBMS), and Software Engineering.
+
+## Technical Skills
+
+**Frontend Development**
+- HTML5, CSS3, JavaScript
+- React.js
+- Bootstrap
+- Responsive Web Design
+
+**Backend Development**
+- Node.js
+- Express.js
+- Java
+- Spring Boot
+- REST APIs
+
+**Database Management**
+- MySQL
+- MongoDB
+- Firebase / Firestore
+
+**Development Tools**
+- Visual Studio Code
+- Git and GitHub
+- Git Bash
+- npm
+- Tableau
+
+## Projects & Practical Experience
+- AI Mock Interview Platform using Next.js, Gemini AI, Vapi, and Firebase.
+- Women Safety Platform with live location tracking, emergency alerts, and evidence capture.
+- Event Management System with event registration and participant management.
+- Arduino-Based Fire Extinguisher Robot using flame sensors, motor control, servo motors, and a water pump.
+
+## Career Interests
+- Full-Stack Web Development
+- Software Engineering
+- Artificial Intelligence
+- Backend Development
+- Application Development
+- Database Management
+
+## Additional Technical Interests
+- Linux and Windows dual boot.
+- Linux-based web development environments.
+- Git and GitHub collaboration.
+- AI integration in web applications.
+- Modern JavaScript frameworks.
+- Cloud technologies and application deployment.
+
+## Learning & Development Goals
+- Strengthening JavaScript and React.js fundamentals.
+- Improving full-stack development skills.
+- Building real-world software projects.
+- Understanding professional development workflows.
+- Improving problem-solving and debugging abilities.
+- Preparing for software development internships and placements.
+
+## Additional Interests
+- YouTube content creation and vlogging.
+- Video editing.
+- UI/UX and website design.
+- Robotics and Internet of Things (IoT).
+- Exploring new technologies.
+
+## Professional Summary
+An aspiring software developer interested in full-stack web development, artificial intelligence, and emerging technologies. Possesses foundational knowledge of frontend and backend development, database management, and version control. Interested in building practical applications, exploring new technologies, and continuously improving programming and problem-solving skills. Focused on developing industry-relevant technical expertise and pursuing opportunities in software engineering and web development.
