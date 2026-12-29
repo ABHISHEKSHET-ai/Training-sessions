@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Webpage</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #141e30, #243b55);
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            margin: 100px auto;
+            padding: 40px;
+            max-width: 600px;
+        }
+
+        h1 {
+            font-size: 40px;
+            animation: slideDown 1.5s ease;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.8;
+            animation: fadeIn 3s ease;
+        }
+
+        button {
+            padding: 12px 30px;
+            background-color: #00c9a7;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.4s;
+        }
+
+        button:hover {
+            background-color: #008f7a;
+            transform: scale(1.1);
+        }
+
+        /* Heading Animation */
+        @keyframes slideDown {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /* Paragraph Animation */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Floating Animation */
+        .circle {
+            width: 80px;
+            height: 80px;
+            background-color: #00c9a7;
+            border-radius: 50%;
+            margin: 30px auto;
+            animation: floating 2s infinite alternate;
+        }
+
+        @keyframes floating {
+            from {
+                transform: translateY(0);
+            }
+            to {
+                transform: translateY(-25px);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Welcome to My Website!</h1>
+
+        <div class="circle"></div>
+
+        <p>
+            Welcome to my animated webpage. 
+            HTML helps us create the structure of a website,
+            while CSS makes it beautiful and attractive.
+            With CSS animations, we can add smooth effects,
+            transitions, and movements to different elements.
+            Explore the world of web development and create
+            something amazing!
+        </p>
+
+        <button>Explore More</button>
+
+    </div>
+
+</body>
+</html>
